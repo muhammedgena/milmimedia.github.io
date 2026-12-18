@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-labelledby="t d">
+<title id="t">MILKI MEDIA &amp; BUSINESS GROUP</title><desc id="d">Open book with rising golden bars and upward arrow.</desc>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffdc45"/><stop offset="1" stop-color="#e99b00"/></linearGradient></defs>
+<g transform="translate(12 10)">
+ <path d="M18 104 Q76 66 143 105 Q208 66 268 104 L268 132 Q204 94 143 132 Q78 94 18 132Z" fill="#082b60"/>
+ <path d="M143 105V132" stroke="#fff" stroke-width="5"/>
+ <path d="M43 94L43 75 68 82 68 61 93 69 93 45 118 54 118 25 143 35 143 104Z" fill="url(#g)"/>
+ <path d="M143 104L143 35 168 26 168 51 193 40 193 61 218 52 218 73 243 65 243 85Z" fill="#0b4c9a"/>
+ <path d="M47 92L221 13" stroke="#f6b900" stroke-width="8" stroke-linecap="round"/>
+ <path d="M203 10L229 9 221 35" fill="none" stroke="#f6b900" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12 139Q79 108 143 143Q207 108 274 139" fill="none" stroke="#f2b400" stroke-width="7" stroke-linecap="round"/>
+</g>
+<text x="310" y="72" font-family="Arial,sans-serif" font-weight="800" font-size="45" fill="#082b60">MILKI MEDIA</text>
+<text x="310" y="119" font-family="Arial,sans-serif" font-weight="800" font-size="34" fill="#d99b00">&amp; BUSINESS GROUP</text>
+<text x="313" y="153" font-family="Arial,sans-serif" font-size="19" letter-spacing="2" fill="#25446b">LEARN • GROW • SUCCEED</text>
+</svg>
